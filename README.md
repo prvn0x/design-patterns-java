@@ -250,15 +250,3 @@ Contributions are welcome! If you'd like to add more patterns or improve existin
 ## Author
 
 Praveen Singh
-
----
-
-**Note:** This repository is created for educational purposes to demonstrate design pattern implementations in Java.
-
-## Why This Structure?
-
-✅ **One-click run in IntelliJ** - Just right-click and run
-✅ **Standard Java conventions** - Follows industry best practices
-✅ **Clean package organization** - Easy to navigate
-✅ **Professional** - Recruiter-friendly structure
-✅ **Scalable** - Easy to add new patterns
